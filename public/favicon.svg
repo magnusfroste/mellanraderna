@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mellan raderna">
+  <rect width="64" height="64" rx="14" fill="#2A6F7F"/>
+  <rect x="15" y="19" width="34" height="5" rx="2.5" fill="#FBF7EF"/>
+  <rect x="15" y="29.5" width="34" height="5" rx="2.5" fill="#E8B94A"/>
+  <rect x="15" y="40" width="34" height="5" rx="2.5" fill="#FBF7EF"/>
+</svg>

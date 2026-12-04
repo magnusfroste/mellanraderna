@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Mellan raderna – läsa mellan raderna, svenska åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-04">
+<meta name="description" content="Läsa mellan raderna i svenska åk 7–9: en kort text, en fråga och tre svarskort. Rätt svar står aldrig rakt ut – eleven måste räkna ut det ur ledtrådarna. Tre nivåer, förinspelad röst och förklaring efter varje svar.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Mellan raderna</h1>
+    <p class="starttext">En kort text står på skärmen. Frågan handlar om det som <em>inte</em> står rakt ut: vad du kan räkna ut, hur någon känns och varför det blev så. Tre svarskort hör ihop med varje text, och efter svaret skrivs och läses förklaringen upp.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, svenska åk 7–9:</strong> ”Att urskilja innehåll som kan vara direkt uttalat eller indirekt uttryckt i texten.” (SV.7-9.1.1)</p>
+      <p>Appen tränar slutledning vid läsning – det som brukar kallas att läsa mellan raderna. Varje uppgift ger en kort text med ledtrådar och en fråga där svaret aldrig står ordagrant. Nivå 1 handlar om att räkna ut tid, plats och situation, nivå 2 om att läsa av en persons känsla ur kroppsspråk och handlingar, och nivå 3 om att knyta ihop två ledtrådar till en orsak.</p>
+      <p>Förklaringen efter varje svar pekar ut vilken ledtråd som bär svaret, så att metoden syns och inte bara resultatet. Ett fel kostar ingen stjärna: eleven får läsa om och försöka igen, och efter två fel pulserar rätt kort. Stjärnan delas ut när svaret blir rätt på första försöket.</p>
+      <p>Texten, frågan och förklaringen skrivs alltid ut på skärmen, så appen fungerar med ljudet avstängt. Inga konton, ingen reklam, inga länkar ut och inga uppgifter om barn.</p>
+      <p class="rost">Röst: omni (Shipholms rösttjänst).</p>
+    </div>
+    <p class="version">Version 1 · uppdaterad 2026-12-04</p>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <section id="textkort" aria-label="Texten">
+    <div id="kotten" aria-hidden="true"></div>
+    <p id="texten"></p>
+    <button id="lasIgen" type="button" aria-label="Läs texten igen">🔈 Läs igen</button>
+  </section>
+  <p id="fragan"></p>
+  <div id="svar" role="group" aria-label="Svarskort"></div>
+  <p id="svarstext" aria-live="polite"></p>
+  <div id="nastarad" hidden><button id="nasta" type="button">Nästa</button></div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <p id="rutaSiffra"></p>
+    <button id="rutaKnapp" type="button" aria-label="Spela igen">▶</button>
+  </div>
+</div>
+
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
