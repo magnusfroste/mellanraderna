@@ -222,7 +222,6 @@ function startaNiv(n) {
 function init() {
   $('#startkotte').innerHTML = kotten('hejar');
   $('#spela').addEventListener('click', function () {
-    if (window.__rostUpplas) window.__rostUpplas();
     skicka('round_start');
     startaNiv(1);
     tala(D.fraser.start);
@@ -245,9 +244,6 @@ function init() {
       if (window.__rostStopp) window.__rostStopp();
     }
   });
-  if (window.__rostUpplas) {
-    document.addEventListener('pointerdown', function () { window.__rostUpplas(); }, { once: true });
-  }
   window.__mr = { S: S, startaNiv: startaNiv, visa: visa, svara: svara, nasta: nasta, uppgift: uppgift };
 }
 init();
