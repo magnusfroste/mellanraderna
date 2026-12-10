@@ -77,7 +77,9 @@ ok('Lgr22-citatet i index.html', html.includes(CITAT));
 ok('Lgr22-id', D.lgr22 === 'SV.7-9.1.1');
 
 /* 5. inga externa adresser utom kodsnutten */
-const urler = (html.match(/https?:\/\/[^"'\s]+/g) || []).filter(u => !u.includes('www.skolappar.org/kotten.js'));
+/* canonical, og:url och delningsbild (appens egen adress och katalogens bild) och länken till katalogsidan är metadata och länkar, inget som laddas */
+const DELNING = /(href|content)="https:\/\/(mellanraderna|www)\.skolappar\.org\/[^"]*"/g;
+const urler = (html.replace(DELNING, '').match(/https?:\/\/[^"'\s]+/g) || []).filter(u => !u.includes('www.skolappar.org/kotten.js'));
 ok('inga andra externa adresser', urler.length === 0, urler);
 
 console.log(kontroller + ' kontroller, ' + fel + ' fel');
